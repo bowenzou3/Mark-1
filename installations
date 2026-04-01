@@ -1,0 +1,38 @@
+# Create a virtual environment
+python -m venv nexus_env
+source nexus_env/bin/activate  # Linux/Mac
+# nexus_env\Scripts\activate   # Windows
+
+# Core Scientific Stack
+pip install numpy pandas polars scipy statsmodels
+
+# Machine Learning & Deep Learning
+pip install scikit-learn xgboost lightgbm catboost
+pip install torch torchvision  # PyTorch for Transformers/LSTM
+pip install tensorflow          # Alternative DL backend
+pip install pymc                # Bayesian inference
+pip install hmmlearn            # Hidden Markov Models
+pip install filterpy            # Kalman Filters
+
+# Financial Data & Technical Analysis
+pip install yfinance polygon-api-client alpaca-py
+pip install pandas-ta ta-lib quantlib
+pip install fredapi             # Federal Reserve economic data
+
+# Kalshi Prediction Market
+pip install kalshi-python
+
+# NLP / Sentiment Analysis
+pip install transformers        # HuggingFace (FinBERT, GPT)
+pip install nltk textblob vaderSentiment
+pip install newsapi-python      # News headlines
+
+# Visualization & Monitoring
+pip install plotly dash matplotlib seaborn
+
+# Backtesting
+pip install vectorbt backtesting
+
+# Utilities
+pip install tenacity schedule python-dotenv websocket-client
+pip install requests aiohttp asyncio
