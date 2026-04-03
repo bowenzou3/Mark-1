@@ -1,0 +1,12 @@
+numpy
+pandas
+requests
+python-dotenv
+yfinance
+fredapi
+vaderSentiment
+transformers
+torch
+dash
+plotly
+kalshi-python

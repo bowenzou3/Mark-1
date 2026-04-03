@@ -1,0 +1,56 @@
+{
+  "stock_predictions": [
+    {
+      "symbol": "AAPL",
+      "close": 255.9199981689453,
+      "expected_return": -0.0020163564893141673,
+      "signal": "NEUTRAL",
+      "rsi_14": 50.34752155540574,
+      "hv_20": 0.19888432067142442,
+      "sentiment": "NO_DATA"
+    },
+    {
+      "symbol": "MSFT",
+      "close": 373.4599914550781,
+      "expected_return": -0.0177250821111106,
+      "signal": "NEUTRAL",
+      "rsi_14": 39.48176071080567,
+      "hv_20": 0.2171743988310832,
+      "sentiment": "NO_DATA"
+    },
+    {
+      "symbol": "NVDA",
+      "close": 177.38999938964844,
+      "expected_return": 0.0013856075555801488,
+      "signal": "NEUTRAL",
+      "rsi_14": 49.080703305891646,
+      "hv_20": 0.3680393876541129,
+      "sentiment": "NO_DATA"
+    },
+    {
+      "symbol": "GOOGL",
+      "close": 295.7699890136719,
+      "expected_return": 0.01149471098132652,
+      "signal": "NEUTRAL",
+      "rsi_14": 47.65535710870152,
+      "hv_20": 0.34714991509778365,
+      "sentiment": "NO_DATA"
+    },
+    {
+      "symbol": "AMZN",
+      "close": 209.77000427246094,
+      "expected_return": -0.009477820585014701,
+      "signal": "NEUTRAL",
+      "rsi_14": 49.59323012303523,
+      "hv_20": 0.30923803433095154,
+      "sentiment": "NO_DATA"
+    }
+  ],
+  "kalshi_opportunities": [],
+  "macro_rows": 0,
+  "correlation_shape": [
+    5,
+    5
+  ],
+  "monte_carlo": {}
+}
